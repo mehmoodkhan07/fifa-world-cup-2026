@@ -10670,11 +10670,11 @@ export const RAW_SQUAD_RECORDS: Record<string, [number, string, string, number, 
     [
       15,
       "MF",
-      "Bernardo Silva",
+      "Cristiano Ronaldo",
       31,
       107,
       14,
-      "Manchester City",
+      "Al Nasar",
       null
     ],
     [
