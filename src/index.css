@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  /* High Density Theme Custom Color Overrides */
+  --color-slate-950: #0A0A0C;
+  --color-slate-900: #141417;
+  --color-slate-850: #1C1C21;
+  --color-slate-800: #2D2D33;
+  --color-slate-705: #3A3A42;
+  --color-slate-100: #E0E0E6;
+  --color-slate-200: #C2C2CD;
+  --color-slate-300: #A8A8B3;
+  --color-slate-400: #8E8E93;
+  --color-slate-450: #7E7E85;
+  --color-slate-500: #6B6B72;
+  --color-slate-550: #55555C;
+  --color-slate-600: #4E4E54;
+  --color-slate-650: #3A3A40;
+  --color-slate-805: #1C1C21;
+  
+  /* Remap emerald green alerts & action metrics to signature high density blue */
+  --color-emerald-950: #141417;
+  --color-emerald-900: #1C1C21;
+  --color-emerald-800: #2D2D33;
+  --color-emerald-605: #2563EB;
+  --color-emerald-600: #3B82F6;
+  --color-emerald-500: #3B82F6;
+  --color-emerald-400: #60A5FA;
+  --color-emerald-300: #93C5FD;
+
+  /* Custom Glow/Neon Accents */
+  --glow-green: 0 0 8px rgba(34, 197, 94, 0.6);
+  --glow-blue: 0 0 10px rgba(59, 130, 246, 0.5);
+  --glow-amber: 0 0 8px rgba(245, 158, 11, 0.5);
+  --glow-red: 0 0 8px rgba(239, 68, 68, 0.6);
+}
+
+/* Custom visual textures and utilities from High Density design specification */
+.bg-high-density-dots {
+  background-image: radial-gradient(#3B82F6 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+/* Custom scrollbars for high density list compartments */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+::-webkit-scrollbar-track {
+  background: #0A0A0C;
+}
+::-webkit-scrollbar-thumb {
+  background: #2D2D33;
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3B82F6;
+}
+
+/* Slim margins and ultra tight spacing for extreme data clarity */
+.high-density-panel {
+  background-color: #141417;
+  border: 1px solid #2D2D33;
+}
+
+.high-density-card {
+  background-color: #1C1C21;
+  border: 1px solid #2D2D33;
+}

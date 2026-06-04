@@ -1,0 +1,6 @@
+{
+  "name": "FIFA World Cup 2026 Portal",
+  "description": "A fully responsive, interactive global soccer tournament site with live-simulated HLS streams, 3D stadium seat maps, automated comment moderation telemetry, and an admin infrastructure monitoring desk.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
